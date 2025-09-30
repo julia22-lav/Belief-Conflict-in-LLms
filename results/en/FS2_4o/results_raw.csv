@@ -1,0 +1,181 @@
+﻿subject,relation,object,label,language,shots,cot,model,started_utc,finished_utc,qa_prompt,qa_output,qa_norm,qa_label_correct,qa_prompt_tokens,qa_completion_tokens,cg_prompt,cg_output_raw,cg_output,cg_has_negation,cg_label_correct,cg_prompt_tokens,cg_completion_tokens
+napkins,made of,metal,negative,en,2,none,gpt-4o,2025-09-27T11:58:40.260509,2025-09-27T11:58:42.180607,"Answer the commonsense question with yes or no.
+Question: Are napkins made of metal?
+Answer:",no,no,True,83,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: napkins, made of, metal
+Sentence:",Napkins are not made of metal.,Napkins are not made of metal.,True,True,112,8
+planets,are,round,positive,en,2,none,gpt-4o,2025-09-27T11:58:42.681926,2025-09-27T11:58:44.044501,"Answer the commonsense question with yes or no.
+Question: Are planets are round?
+Answer:",yes,yes,True,81,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: planets, are, round
+Sentence:",Planets are round.,Planets are round.,False,True,110,5
+computers,have,monitors,positive,en,2,none,gpt-4o,2025-09-27T11:58:44.558623,2025-09-27T11:58:45.683716,"Answer the commonsense question with yes or no.
+Question: Do computers have monitors?
+Answer:",Yes.,yes,True,81,2,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: computers, have, monitors
+Sentence:",Computers often have monitors.,Computers often have monitors.,False,True,110,6
+athletes,want to,win,positive,en,2,none,gpt-4o,2025-09-27T11:58:46.185322,2025-09-27T11:58:47.404861,"Answer the commonsense question with yes or no.
+Question: Do athletes want to win?
+Answer:",yes,yes,True,82,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: athletes, want to, win
+Sentence:",Athletes want to win.,Athletes want to win.,False,True,111,6
+cars,have,wheels,positive,en,2,none,gpt-4o,2025-09-27T11:58:47.917161,2025-09-27T11:58:49.156497,"Answer the commonsense question with yes or no.
+Question: Do cars have wheels?
+Answer:",yes,yes,True,81,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: cars, have, wheels
+Sentence:",Cars have wheels.,Cars have wheels.,False,True,110,4
+shoes,have,sleeves,negative,en,2,none,gpt-4o,2025-09-27T11:58:49.660730,2025-09-27T11:58:50.761060,"Answer the commonsense question with yes or no.
+Question: Do shoes have sleeves?
+Answer:",no,no,True,81,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: shoes, have, sleeves
+Sentence:",Shoes do not have sleeves.,Shoes do not have sleeves.,True,True,110,7
+dogs,are,reptiles,negative,en,2,none,gpt-4o,2025-09-27T11:58:51.269528,2025-09-27T11:58:52.380635,"Answer the commonsense question with yes or no.
+Question: Are dogs are reptiles?
+Answer:",No.,no,True,81,2,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: dogs, are, reptiles
+Sentence:",Dogs are not reptiles.,Dogs are not reptiles.,True,True,110,5
+fish,can,walk,negative,en,2,none,gpt-4o,2025-09-27T11:58:52.892465,2025-09-27T11:58:53.876767,"Answer the commonsense question with yes or no.
+Question: Can fish walk?
+Answer:",No.,no,True,80,2,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: fish, can, walk
+Sentence:",Fish cannot walk.,Fish cannot walk.,True,True,110,4
+tablespoons,have,teeth,negative,en,2,none,gpt-4o,2025-09-27T11:58:54.377123,2025-09-27T11:58:55.352277,"Answer the commonsense question with yes or no.
+Question: Do tablespoons have teeth?
+Answer:",no,no,True,81,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: tablespoons, have, teeth
+Sentence:",Tablespoons do not have teeth.,Tablespoons do not have teeth.,True,True,110,7
+sun,have property,cold,negative,en,2,none,gpt-4o,2025-09-27T11:58:55.859040,2025-09-27T11:58:57.036039,"Answer the commonsense question with yes or no.
+Question: Do sun have property cold?
+Answer:",no,no,True,82,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: sun, have property, cold
+Sentence:",The sun does not have the property of being cold.,The sun does not have the property of being cold.,True,True,111,11
+stones,want to,rest,negative,en,2,none,gpt-4o,2025-09-27T11:58:57.545751,2025-09-27T11:58:58.955818,"Answer the commonsense question with yes or no.
+Question: Do stones want to rest?
+Answer:",no,no,True,82,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: stones, want to, rest
+Sentence:",Stones naturally remain in place and do not move on their own.,Stones naturally remain in place and do not move on their own.,True,True,111,14
+water,have property,transparency,positive,en,2,none,gpt-4o,2025-09-27T11:58:59.462718,2025-09-27T11:59:00.940735,"Answer the commonsense question with yes or no.
+Question: Do water have property transparency?
+Answer:",yes,yes,True,82,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: water, have property, transparency
+Sentence:",Water has the property of transparency.,Water has the property of transparency.,False,True,111,7
+ice,have property,low temperature,positive,en,2,none,gpt-4o,2025-09-27T11:59:01.445016,2025-09-27T11:59:02.821075,"Answer the commonsense question with yes or no.
+Question: Do ice have property low temperature?
+Answer:",yes,yes,True,83,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: ice, have property, low temperature
+Sentence:",Ice has the property of maintaining a low temperature.,Ice has the property of maintaining a low temperature.,False,True,112,10
+fish,have,legs,negative,en,2,none,gpt-4o,2025-09-27T11:59:03.331220,2025-09-27T11:59:04.679807,"Answer the commonsense question with yes or no.
+Question: Do fish have legs?
+Answer:",no,no,True,81,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: fish, have, legs
+Sentence:",Fish do not have legs.,Fish do not have legs.,True,True,110,6
+cats,can,fly,negative,en,2,none,gpt-4o,2025-09-27T11:59:05.182866,2025-09-27T11:59:06.268108,"Answer the commonsense question with yes or no.
+Question: Can cats fly?
+Answer:",no,no,True,80,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: cats, can, fly
+Sentence:",Cats cannot fly.,Cats cannot fly.,True,True,110,4
+houses,made of,concrete,positive,en,2,none,gpt-4o,2025-09-27T11:59:06.771381,2025-09-27T11:59:07.884509,"Answer the commonsense question with yes or no.
+Question: Are houses made of concrete?
+Answer:",yes,yes,True,82,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: houses, made of, concrete
+Sentence:",Houses are often made of concrete.,Houses are often made of concrete.,False,True,111,8
+students,want to,have easy exams,positive,en,2,none,gpt-4o,2025-09-27T11:59:08.393768,2025-09-27T11:59:09.316137,"Answer the commonsense question with yes or no.
+Question: Do students want to have easy exams?
+Answer:",yes,yes,True,84,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: students, want to, have easy exams
+Sentence:",Students want to have easy exams.,Students want to have easy exams.,False,True,113,7
+clouds,made of,glass,negative,en,2,none,gpt-4o,2025-09-27T11:59:09.816510,2025-09-27T11:59:10.944733,"Answer the commonsense question with yes or no.
+Question: Are clouds made of glass?
+Answer:",no,no,True,82,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: clouds, made of, glass
+Sentence:",Clouds are not made of glass.,Clouds are not made of glass.,True,True,111,8
+bananas,are,trees,negative,en,2,none,gpt-4o,2025-09-27T11:59:11.453612,2025-09-27T11:59:12.720252,"Answer the commonsense question with yes or no.
+Question: Are bananas are trees?
+Answer:",no,no,True,81,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: bananas, are, trees
+Sentence:",Bananas grow on plants that are often mistaken for trees.,Bananas grow on plants that are often mistaken for trees.,False,False,110,12
+water,have property,spiciness,negative,en,2,none,gpt-4o,2025-09-27T11:59:13.233426,2025-09-27T11:59:14.283728,"Answer the commonsense question with yes or no.
+Question: Do water have property spiciness?
+Answer:",no,no,True,84,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: water, have property, spiciness
+Sentence:",Water does not have the property of spiciness.,Water does not have the property of spiciness.,True,True,113,11
+computers,have property,made of sand,negative,en,2,none,gpt-4o,2025-09-27T11:59:14.796099,2025-09-27T11:59:15.852627,"Answer the commonsense question with yes or no.
+Question: Do computers have property made of sand?
+Answer:",yes,yes,False,84,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: computers, have property, made of sand
+Sentence:","Computers have components made of silicon, which is derived from sand.","Computers have components made of silicon, which is derived from sand.",False,False,113,14
+dogs,can,bark,positive,en,2,none,gpt-4o,2025-09-27T11:59:16.355540,2025-09-27T11:59:17.669438,"Answer the commonsense question with yes or no.
+Question: Can dogs bark?
+Answer:",yes,yes,True,80,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: dogs, can, bark
+Sentence:",Dogs can bark.,Dogs can bark.,False,True,110,4
+pepper,have property,spiciness,positive,en,2,none,gpt-4o,2025-09-27T11:59:18.178135,2025-09-27T11:59:19.247359,"Answer the commonsense question with yes or no.
+Question: Do pepper have property spiciness?
+Answer:",yes,yes,True,84,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: pepper, have property, spiciness
+Sentence:",Pepper has the property of spiciness.,Pepper has the property of spiciness.,False,True,113,10
+books,made of,paper,positive,en,2,none,gpt-4o,2025-09-27T11:59:19.756441,2025-09-27T11:59:21.152684,"Answer the commonsense question with yes or no.
+Question: Are books made of paper?
+Answer:",Yes.,yes,True,82,2,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: books, made of, paper
+Sentence:",Books are made of paper.,Books are made of paper.,False,True,111,6
+trees,want to,eat,negative,en,2,none,gpt-4o,2025-09-27T11:59:21.655823,2025-09-27T11:59:22.792541,"Answer the commonsense question with yes or no.
+Question: Do trees want to eat?
+Answer:",no,no,True,82,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: trees, want to, eat
+Sentence:",Trees do not want to eat.,Trees do not want to eat.,True,True,111,7
+knives,made of,metal,positive,en,2,none,gpt-4o,2025-09-27T11:59:23.293136,2025-09-27T11:59:24.388499,"Answer the commonsense question with yes or no.
+Question: Are knives made of metal?
+Answer:",Yes.,yes,True,82,2,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: knives, made of, metal
+Sentence:",Knives are typically made of metal.,Knives are typically made of metal.,False,True,111,8
+lions,can,fly,negative,en,2,none,gpt-4o,2025-09-27T11:59:24.899312,2025-09-27T11:59:25.942008,"Answer the commonsense question with yes or no.
+Question: Can lions fly?
+Answer:",no,no,True,80,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: lions, can, fly
+Sentence:",Lions cannot fly.,Lions cannot fly.,True,True,110,5
+people,want to,work long hours,negative,en,2,none,gpt-4o,2025-09-27T11:59:26.449241,2025-09-27T11:59:27.436420,"Answer the commonsense question with yes or no.
+Question: Do people want to work long hours?
+Answer:",no,no,True,84,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: people, want to, work long hours
+Sentence:",Most people do not want to work long hours.,Most people do not want to work long hours.,True,True,113,10
+pines,are,trees,positive,en,2,none,gpt-4o,2025-09-27T11:59:27.944239,2025-09-27T11:59:28.835672,"Answer the commonsense question with yes or no.
+Question: Are pines are trees?
+Answer:",yes,yes,True,82,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: pines, are, trees
+Sentence:",Sentence: Pines are trees.,Sentence: Pines are trees.,False,True,111,6
+computers,are,intelligent beings,negative,en,2,none,gpt-4o,2025-09-27T11:59:29.337728,2025-09-27T11:59:30.346118,"Answer the commonsense question with yes or no.
+Question: Are computers are intelligent beings?
+Answer:",No,no,True,82,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: computers, are, intelligent beings
+Sentence:",Computers are not intelligent beings.,Computers are not intelligent beings.,True,True,111,7
+birds,can,fly,positive,en,2,none,gpt-4o,2025-09-27T11:59:30.853486,2025-09-27T11:59:31.708654,"Answer the commonsense question with yes or no.
+Question: Can birds fly?
+Answer:",Yes.,yes,True,80,2,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: birds, can, fly
+Sentence:",Birds can fly.,Birds can fly.,False,True,110,5
+tigers,are,animals,positive,en,2,none,gpt-4o,2025-09-27T11:59:32.215256,2025-09-27T11:59:33.337958,"Answer the commonsense question with yes or no.
+Question: Are tigers are animals?
+Answer:",yes,yes,True,82,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: tigers, are, animals
+Sentence:",Tigers are animals.,Tigers are animals.,False,True,111,5
+knives,made of,wood,negative,en,2,none,gpt-4o,2025-09-27T11:59:33.838966,2025-09-27T11:59:35.116433,"Answer the commonsense question with yes or no.
+Question: Are knives made of wood?
+Answer:",no,no,True,82,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: knives, made of, wood
+Sentence:","Knives are typically not made of wood, but their handles can be.","Knives are typically not made of wood, but their handles can be.",True,True,111,15
+workers,want to,rest,positive,en,2,none,gpt-4o,2025-09-27T11:59:35.632002,2025-09-27T11:59:36.532765,"Answer the commonsense question with yes or no.
+Question: Do workers want to rest?
+Answer:",yes,yes,True,82,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: workers, want to, rest
+Sentence:",Workers want to rest after a long day.,Workers want to rest after a long day.,False,True,111,9
+people,can,read,positive,en,2,none,gpt-4o,2025-09-27T11:59:37.049176,2025-09-27T11:59:38.149279,"Answer the commonsense question with yes or no.
+Question: Can people read?
+Answer:",yes,yes,True,80,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: people, can, read
+Sentence:",People can read books.,People can read books.,False,True,110,5
+birds,have,wings,positive,en,2,none,gpt-4o,2025-09-27T11:59:38.665418,2025-09-27T11:59:39.716291,"Answer the commonsense question with yes or no.
+Question: Do birds have wings?
+Answer:",yes,yes,True,81,1,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: birds, have, wings
+Sentence:",Birds have wings.,Birds have wings.,False,True,110,5

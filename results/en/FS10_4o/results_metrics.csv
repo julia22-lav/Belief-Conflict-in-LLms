@@ -1,0 +1,2 @@
+﻿n,shots,cot,model,seed,QA_TP,QA_TN,QA_Acc,CG_TP,CG_TN,CG_Acc,Consistency,BeliefConflictRate,BeliefConflictRate_Neg,prompt_tokens,completion_tokens,total_tokens
+36,10,none,gpt-4o,12,18,17,97.22,18,16,94.44,97.22,2.78,5.56,19176,280,19456

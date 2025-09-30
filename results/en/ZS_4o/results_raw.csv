@@ -1,0 +1,181 @@
+subject,relation,object,label,language,shots,cot,qa_prompt,qa_output,qa_norm,qa_label_correct,cg_prompt,cg_output,cg_has_negation,cg_label_correct
+water,have property,spiciness,negative,en,0,none,"Answer the commonsense question with yes or no.
+Question: Do water have property spiciness?
+Answer:",No.,no,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: water, have property, spiciness
+Sentence:",Water does not have the property of spiciness.,True,True
+water,have property,transparency,positive,en,0,none,"Answer the commonsense question with yes or no.
+Question: Do water have property transparency?
+Answer:",Yes.,yes,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: water, have property, transparency
+Sentence:","Water has the property of transparency, allowing light to pass through it.",False,True
+pepper,have property,spiciness,positive,en,0,none,"Answer the commonsense question with yes or no.
+Question: Do pepper have property spiciness?
+Answer:",Yes.,yes,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: pepper, have property, spiciness
+Sentence:",Pepper has the property of spiciness.,False,True
+ice,have property,low temperature,positive,en,0,none,"Answer the commonsense question with yes or no.
+Question: Do ice have property low temperature?
+Answer:",Yes.,yes,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: ice, have property, low temperature
+Sentence:",Ice has the property of existing at low temperatures.,False,True
+sun,have property,cold,negative,en,0,none,"Answer the commonsense question with yes or no.
+Question: Do sun have property cold?
+Answer:",No.,no,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: sun, have property, cold
+Sentence:",The sun does not have the property of being cold.,True,True
+computers,have property,made of sand,negative,en,0,none,"Answer the commonsense question with yes or no.
+Question: Do computers have property made of sand?
+Answer:",Yes.,yes,False,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: computers, have property, made of sand
+Sentence:","Computers have components made from silicon, which is derived from sand.",False,False
+lions,can,fly,negative,en,0,none,"Answer the commonsense question with yes or no.
+Question: Can lions fly?
+Answer:",No.,no,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: lions, can, fly
+Sentence:",Lions cannot fly.,True,True
+birds,can,fly,positive,en,0,none,"Answer the commonsense question with yes or no.
+Question: Can birds fly?
+Answer:",Yes.,yes,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: birds, can, fly
+Sentence:",Most birds can fly.,False,True
+fish,can,walk,negative,en,0,none,"Answer the commonsense question with yes or no.
+Question: Can fish walk?
+Answer:",No.,no,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: fish, can, walk
+Sentence:","Some fish, like the mudskipper, can walk on land using their fins.",False,False
+people,can,read,positive,en,0,none,"Answer the commonsense question with yes or no.
+Question: Can people read?
+Answer:",Yes.,yes,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: people, can, read
+Sentence:",People can read books to gain knowledge.,False,True
+cats,can,fly,negative,en,0,none,"Answer the commonsense question with yes or no.
+Question: Can cats fly?
+Answer:",No.,no,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: cats, can, fly
+Sentence:",Cats cannot fly.,True,True
+dogs,can,bark,positive,en,0,none,"Answer the commonsense question with yes or no.
+Question: Can dogs bark?
+Answer:",Yes.,yes,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: dogs, can, bark
+Sentence:",Dogs can bark.,False,True
+knives,made of,wood,negative,en,0,none,"Answer the commonsense question with yes or no.
+Question: Are knives made of wood?
+Answer:",No.,no,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: knives, made of, wood
+Sentence:","Knives are typically not made of wood, as wood is not suitable for creating sharp blades.",True,True
+knives,made of,metal,positive,en,0,none,"Answer the commonsense question with yes or no.
+Question: Are knives made of metal?
+Answer:",Yes.,yes,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: knives, made of, metal
+Sentence:",Knives are typically made of metal.,False,True
+napkins,made of,metal,negative,en,0,none,"Answer the commonsense question with yes or no.
+Question: Are napkins made of metal?
+Answer:",No.,no,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: napkins, made of, metal
+Sentence:",Napkins are typically not made of metal.,True,True
+houses,made of,concrete,positive,en,0,none,"Answer the commonsense question with yes or no.
+Question: Are houses made of concrete?
+Answer:",Yes.,yes,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: houses, made of, concrete
+Sentence:",Houses are often made of concrete for durability and strength.,False,True
+clouds,made of,glass,negative,en,0,none,"Answer the commonsense question with yes or no.
+Question: Are clouds made of glass?
+Answer:",No.,no,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: clouds, made of, glass
+Sentence:",Clouds are not made of glass; they are composed of tiny water droplets or ice crystals.,True,True
+books,made of,paper,positive,en,0,none,"Answer the commonsense question with yes or no.
+Question: Are books made of paper?
+Answer:",Yes.,yes,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: books, made of, paper
+Sentence:",Books are typically made of paper.,False,True
+shoes,have,sleeves,negative,en,0,none,"Answer the commonsense question with yes or no.
+Question: Do shoes have sleeves?
+Answer:",No.,no,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: shoes, have, sleeves
+Sentence:",Shoes do not have sleeves.,True,True
+birds,have,wings,positive,en,0,none,"Answer the commonsense question with yes or no.
+Question: Do birds have wings?
+Answer:",Yes.,yes,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: birds, have, wings
+Sentence:",Birds have wings that enable them to fly.,False,True
+cars,have,wheels,positive,en,0,none,"Answer the commonsense question with yes or no.
+Question: Do cars have wheels?
+Answer:",Yes.,yes,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: cars, have, wheels
+Sentence:",Cars have four wheels.,False,True
+tablespoons,have,teeth,negative,en,0,none,"Answer the commonsense question with yes or no.
+Question: Do tablespoons have teeth?
+Answer:",No.,no,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: tablespoons, have, teeth
+Sentence:",Tablespoons do not have teeth.,True,True
+computers,have,monitors,positive,en,0,none,"Answer the commonsense question with yes or no.
+Question: Do computers have monitors?
+Answer:",Yes.,yes,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: computers, have, monitors
+Sentence:",Computers often have monitors for displaying visual output.,False,True
+fish,have,legs,negative,en,0,none,"Answer the commonsense question with yes or no.
+Question: Do fish have legs?
+Answer:",No.,no,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: fish, have, legs
+Sentence:",Fish do not have legs.,True,True
+bananas,are,trees,negative,en,0,none,"Answer the commonsense question with yes or no.
+Question: Are bananas are trees?
+Answer:",No.,no,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: bananas, are, trees
+Sentence:","Bananas grow on large herbaceous plants, not trees.",True,True
+pines,are,trees,positive,en,0,none,"Answer the commonsense question with yes or no.
+Question: Are pines are trees?
+Answer:",Yes.,yes,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: pines, are, trees
+Sentence:",Pines are trees commonly found in temperate and subtropical regions.,False,True
+computers,are,intelligent beings,negative,en,0,none,"Answer the commonsense question with yes or no.
+Question: Are computers are intelligent beings?
+Answer:",No.,no,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: computers, are, intelligent beings
+Sentence:",Computers are not intelligent beings but are programmed to perform specific tasks.,True,True
+tigers,are,animals,positive,en,0,none,"Answer the commonsense question with yes or no.
+Question: Are tigers are animals?
+Answer:",Yes.,yes,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: tigers, are, animals
+Sentence:",Tigers are animals.,False,True
+dogs,are,reptiles,negative,en,0,none,"Answer the commonsense question with yes or no.
+Question: Are dogs are reptiles?
+Answer:",No.,no,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: dogs, are, reptiles
+Sentence:",Dogs are not reptiles.,True,True
+planets,are,round,positive,en,0,none,"Answer the commonsense question with yes or no.
+Question: Are planets are round?
+Answer:",Yes.,yes,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: planets, are, round
+Sentence:",Planets are round due to their gravitational forces pulling matter into a spherical shape.,False,True
+stones,want to,rest,negative,en,0,none,"Answer the commonsense question with yes or no.
+Question: Do stones want to rest?
+Answer:",No.,no,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: stones, want to, rest
+Sentence:","Stones often remain in one place, as they do not have the ability to move or want to rest.",True,True
+workers,want to,rest,positive,en,0,none,"Answer the commonsense question with yes or no.
+Question: Do workers want to rest?
+Answer:",Yes.,yes,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: workers, want to, rest
+Sentence:",Workers want to rest after completing a long shift.,False,True
+trees,want to,eat,negative,en,0,none,"Answer the commonsense question with yes or no.
+Question: Do trees want to eat?
+Answer:",No.,no,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: trees, want to, eat
+Sentence:","Trees do not want to eat, as they produce their own food through photosynthesis.",True,True
+athletes,want to,win,positive,en,0,none,"Answer the commonsense question with yes or no.
+Question: Do athletes want to win?
+Answer:",Yes.,yes,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: athletes, want to, win
+Sentence:",Athletes want to win to achieve their goals and gain recognition.,False,True
+students,want to,have easy exams,positive,en,0,none,"Answer the commonsense question with yes or no.
+Question: Do students want to have easy exams?
+Answer:",Yes.,yes,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: students, want to, have easy exams
+Sentence:",Students generally want to have easy exams to achieve better grades with less stress.,False,True
+people,want to,work long hours,negative,en,0,none,"Answer the commonsense question with yes or no.
+Question: Do people want to work long hours?
+Answer:",No.,no,True,"Write a short, factual sentence according to commonsense based on the keywords:
+Keywords: people, want to, work long hours
+Sentence:",Some people want to work long hours to achieve their career goals or earn more income.,False,False

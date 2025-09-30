@@ -1,0 +1,2 @@
+n,shots,cot,model,QA_TP,QA_TN,QA_Acc,CG_TP,CG_TN,CG_Acc,Consistency,BeliefConflictRate,prompt_tokens,completion_tokens,total_tokens
+36,0,none,gpt-4o-mini,18,18,100.0,18,12,83.33,83.33,16.67,2148,489,2637
